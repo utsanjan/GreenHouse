@@ -6,7 +6,7 @@
     "test": "node rules.test.mjs && FIREBASE_DATABASE_EMULATOR_HOST=127.0.0.1:9123 node functions.test.js && FIREBASE_DATABASE_EMULATOR_HOST=127.0.0.1:9123 node backfill.test.js"
   },
   "devDependencies": {
-    "@firebase/rules-unit-testing": "^5.0.0",
-    "firebase": "^12.0.0"
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "firebase": "^13.5.0"
   }
 }
