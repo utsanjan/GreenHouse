@@ -22,15 +22,13 @@ Post photos, follow conversations and chat, all in a calm, green space.
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/1-home.jpg" width="200" alt="Home feed">&nbsp;
-  <img src="docs/screenshots/2-post.jpg" width="200" alt="Post with comments">&nbsp;
-  <img src="docs/screenshots/3-profile.jpg" width="200" alt="Profile">&nbsp;
-  <img src="docs/screenshots/4-menu.jpg" width="200" alt="Menu">
-</p>
-<p align="center">
-  <img src="docs/screenshots/5-new-post.jpg" width="200" alt="New post">&nbsp;
-  <img src="docs/screenshots/6-settings-dark.jpg" width="200" alt="Settings in dark mode">&nbsp;
-  <img src="docs/screenshots/7-home-dark.jpg" width="200" alt="Home feed in dark mode">
+  <img src="docs/screenshots/1-home.jpg" width="13%" alt="Home feed">
+  <img src="docs/screenshots/2-post.jpg" width="13%" alt="Post with comments">
+  <img src="docs/screenshots/3-profile.jpg" width="13%" alt="Profile">
+  <img src="docs/screenshots/4-menu.jpg" width="13%" alt="Menu">
+  <img src="docs/screenshots/5-new-post.jpg" width="13%" alt="New post">
+  <img src="docs/screenshots/6-settings-dark.jpg" width="13%" alt="Settings in dark mode">
+  <img src="docs/screenshots/7-home-dark.jpg" width="13%" alt="Home feed in dark mode">
 </p>
 
 ## Features
