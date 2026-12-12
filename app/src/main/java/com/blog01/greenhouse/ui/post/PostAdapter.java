@@ -158,9 +158,22 @@ public class PostAdapter extends ListAdapter<FeedItem, PostAdapter.VH> {
             if (lp.height == 0 && value.equals(lp.dimensionRatio)) {
                 return;
             }
+            boolean reshaped = lp.height == 0 && lp.dimensionRatio != null;
             lp.height = 0;
             lp.dimensionRatio = value;
             b.images.setLayoutParams(lp);
+            if (reshaped) {
+                // Glide crops each photo to the frame size it saw when loading, so once the
+                // frame has its new shape, load them again or they'd be cropped twice.
+                b.images.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+                    @Override
+                    public void onLayoutChange(View v, int l, int t, int r, int bottom,
+                                               int ol, int ot, int or, int ob) {
+                        v.removeOnLayoutChangeListener(this);
+                        images.notifyItemRangeChanged(0, images.getItemCount());
+                    }
+                });
+            }
             // The photo can arrive while the list is mid-layout, when RecyclerView drops this
             // request; ask again afterwards so the rows below move down instead of overlapping.
             b.getRoot().post(() -> {
