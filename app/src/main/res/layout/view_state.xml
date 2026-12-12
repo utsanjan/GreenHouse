@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.GreenHouse.Panel"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:visibility="gone"
+    tools:visibility="visible"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="24dp">
+
+    <FrameLayout
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:background="@drawable/bg_state_tile"
+        android:clipChildren="false">
+
+        <ImageView
+            android:id="@+id/state_icon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            app:tint="@color/colorPrimaryDark"
+            tools:src="@drawable/ic_home" />
+
+        <!-- small leaf accent from the logo -->
+        <ImageView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="-22dp"
+            android:layout_marginEnd="-22dp"
+            android:importantForAccessibility="no"
+            android:rotation="12"
+            android:src="@drawable/ic_launcher_foreground"
+            app:tint="@color/colorPrimaryDark" />
+    </FrameLayout>
+
+    <TextView
+        android:textAppearance="@style/TextAppearance.GreenHouse.Title"
+        android:id="@+id/state_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        tools:text="Nothing here yet" />
+
+    <TextView
+        android:textAppearance="@style/TextAppearance.GreenHouse.Body"
+        android:id="@+id/state_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        tools:text="Posts appear here." />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/state_action"
+        style="@style/Widget.GreenHouse.Button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"
+        tools:text="Find people"
+        tools:visibility="visible" />
+</LinearLayout>

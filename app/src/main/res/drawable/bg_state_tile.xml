@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Empty-state artwork: a soft brand-green tile behind the icon. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="315"
+        android:startColor="#3300E186"
+        android:endColor="#3300C9A0" />
+    <corners android:radius="28dp" />
+</shape>

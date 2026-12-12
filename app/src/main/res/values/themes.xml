@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The original GreenHouse look: green toolbar, leaf background, white cards. -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+        <item name="colorControlActivated">@color/colorPrimaryDark</item>
+        <item name="colorSurface">@color/surface</item>
+        <!-- Surfaces keep their exact palette colour in dark mode (no automatic lightening). -->
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="colorOnSurface">@color/text_dark</item>
+        <item name="android:textColorPrimary">@color/text_dark</item>
+        <item name="android:textColorSecondary">@color/text_grey</item>
+        <item name="android:windowBackground">@drawable/screen_background</item>
+        <item name="toolbarStyle">@style/Widget.GreenHouse.Toolbar</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.GreenHouse.Dialog</item>
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+        <!-- One corner scale for every Material component: rounded rectangles, never pills. -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.GreenHouse.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.GreenHouse.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.GreenHouse.Large</item>
+        <item name="popupMenuBackground">@drawable/bg_menu</item>
+        <item name="android:popupElevation">8dp</item>
+        <item name="snackbarStyle">@style/Widget.GreenHouse.Snackbar</item>
+        <item name="tabStyle">@style/Widget.GreenHouse.Tabs</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.GreenHouse.BottomSheet</item>
+    </style>
+
+    <style name="ThemeOverlay.GreenHouse.BottomSheet" parent="ThemeOverlay.MaterialComponents.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.GreenHouse.BottomSheet</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+    </style>
+
+    <style name="Widget.GreenHouse.BottomSheet" parent="Widget.MaterialComponents.BottomSheet.Modal">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.GreenHouse.Sheet</item>
+        <item name="backgroundTint">@color/surface</item>
+    </style>
+
+    <style name="ShapeAppearance.GreenHouse.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/corner_large</item>
+        <item name="cornerSizeTopRight">@dimen/corner_large</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- Full-screen photos: see-through window so the post shows behind while swiping down to close. -->
+    <style name="AppTheme.PhotoViewer">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+    </style>
+
+    <style name="AppTheme.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ic_launcher_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_leaf</item>
+        <item name="windowSplashScreenAnimationDuration">550</item>
+        <item name="postSplashScreenTheme">@style/AppTheme</item>
+    </style>
+
+    <!-- Original app_bar_layout: colorPrimaryDark with white title and icons. -->
+    <style name="Widget.GreenHouse.Toolbar" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@drawable/bg_bar</item>
+        <item name="android:minHeight">?attr/actionBarSize</item>
+        <item name="titleTextColor">@android:color/white</item>
+        <item name="titleTextAppearance">@style/TextAppearance.GreenHouse.Toolbar</item>
+        <item name="subtitleTextColor">#DDFFFFFF</item>
+        <!-- White hamburger, back arrow and action icons. -->
+        <item name="materialThemeOverlay">@style/ThemeOverlay.MaterialComponents.Dark.ActionBar</item>
+        <item name="popupTheme">@style/ThemeOverlay.GreenHouse.Popup</item>
+    </style>
+
+    <style name="ThemeOverlay.GreenHouse.Popup" parent="ThemeOverlay.GreenHouse.PopupBase">
+        <item name="popupMenuBackground">@drawable/bg_menu</item>
+        <item name="android:popupElevation">8dp</item>
+    </style>
+
+    <!-- Light popups by day; values-night swaps in the dark base. -->
+    <style name="ThemeOverlay.GreenHouse.PopupBase" parent="ThemeOverlay.MaterialComponents.Light" />
+
+    <style name="Widget.GreenHouse.Snackbar" parent="Widget.MaterialComponents.Snackbar">
+        <item name="shapeAppearance">@style/ShapeAppearance.GreenHouse.Small</item>
+        <item name="android:layout_margin">12dp</item>
+    </style>
+
+    <style name="Widget.GreenHouse.Tabs" parent="Widget.MaterialComponents.TabLayout">
+        <item name="tabIndicator">@drawable/tab_indicator</item>
+        <item name="tabIndicatorFullWidth">false</item>
+        <item name="tabIndicatorColor">@android:color/white</item>
+        <item name="tabSelectedTextColor">@android:color/white</item>
+        <item name="tabTextColor">#CCFFFFFF</item>
+        <item name="tabRippleColor">@color/ripple_light</item>
+        <item name="tabTextAppearance">@style/TextAppearance.GreenHouse.Tab</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Tab" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <style name="ThemeOverlay.GreenHouse.Dialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorPrimary">@color/colorPrimaryDark</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.GreenHouse.Large</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.GreenHouse.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.GreenHouse.DialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.GreenHouse.DialogButton</item>
+    </style>
+
+    <style name="Widget.GreenHouse.DialogButton" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.GreenHouse.Small</item>
+    </style>
+
+    <!-- Original rounded grey input (drawable/inputs). -->
+    <style name="Widget.GreenHouse.Input" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:background">@drawable/inputs</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:textColorHint">@color/text_grey</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Original gradient button (drawable/btn_background), now a rounded rectangle. -->
+    <style name="Widget.GreenHouse.Button" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:background">@drawable/btn_background</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Secondary action: soft green fill, green text. One filled button per screen, the rest tonal. -->
+    <style name="Widget.GreenHouse.Button.Tonal">
+        <item name="android:background">@drawable/bg_tonal</item>
+        <item name="android:textColor">@color/tonal_text</item>
+    </style>
+
+    <!-- Compact button for list rows (Accept, Add friend, Unblock...). -->
+    <style name="Widget.GreenHouse.Button.Small">
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+    </style>
+
+    <style name="Widget.GreenHouse.Button.Small.Tonal">
+        <item name="android:background">@drawable/bg_tonal</item>
+        <item name="android:textColor">@color/tonal_text</item>
+    </style>
+
+    <!-- Profile numbers ("2 / Posts"): tappable, no button chrome. -->
+    <style name="Widget.GreenHouse.Stat" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/ripple_rounded</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.GreenHouse.Meta</item>
+    </style>
+
+    <!-- Original solid green button (drawable/button), used for Login and Post. -->
+    <style name="Widget.GreenHouse.Button.Solid">
+        <item name="android:background">@drawable/button</item>
+    </style>
+
+    <!-- Original grey links on the login card. -->
+    <style name="Widget.GreenHouse.Link" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <!-- Still the original grey, dark enough to read on the frosted card over dark leaves. -->
+        <item name="android:textColor">@color/link_text</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Original translucent white card on the leaf background. -->
+    <style name="Widget.GreenHouse.Panel" parent="">
+        <item name="android:background">@drawable/panel</item>
+    </style>
+
+    <!-- Profile pictures: a circle with a soft shadow beneath (softer still on Android 9+). -->
+    <style name="Widget.GreenHouse.Avatar" parent="Base.Widget.GreenHouse.Avatar" />
+
+    <style name="Base.Widget.GreenHouse.Avatar" parent="">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.GreenHouse.Circle</item>
+        <item name="android:scaleType">centerCrop</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:elevation">3dp</item>
+    </style>
+
+    <style name="ShapeAppearance.GreenHouse.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearance.GreenHouse.Rounded" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/corner_medium</item>
+    </style>
+
+    <style name="ShapeAppearance.GreenHouse.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/corner_small</item>
+    </style>
+
+    <style name="ShapeAppearance.GreenHouse.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/corner_medium</item>
+    </style>
+
+    <style name="ShapeAppearance.GreenHouse.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/corner_large</item>
+    </style>
+
+    <style name="Widget.GreenHouse.SettingsRow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:textSize">16sp</item>
+        <item name="drawableTint">@color/text_dark</item>
+    </style>
+
+    <!-- A group title inside a settings panel. -->
+    <style name="Widget.GreenHouse.SettingsHeader" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.GreenHouse.Meta</item>
+    </style>
+
+    <!-- Separates groups inside a settings panel. -->
+    <style name="Widget.GreenHouse.SettingsDivider" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:layout_marginEnd">20dp</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+
+    <!-- A settings row with its current value on the right. -->
+    <style name="Widget.GreenHouse.SettingsValueRow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+
+    <!--
+        Type scale. One family (Roboto / sans-serif) in three weights; the original thin
+        display face is kept for the Login and Register headings.
+          Display 40 thin · Headline 22 medium · Title 20 medium · Lead 18
+          BodyLarge 16 · Name 16 medium · Body 15 · Secondary 15 grey
+          Label 14 medium · Meta 13 grey · Caption 12
+    -->
+    <style name="TextAppearance.GreenHouse" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Display">
+        <item name="android:fontFamily">sans-serif-thin</item>
+        <item name="android:textSize">40sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Headline">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Title">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Lead">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.BodyLarge">
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Name">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Body">
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Secondary">
+        <item name="android:textColor">@color/text_grey</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Label">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Meta">
+        <item name="android:textColor">@color/text_grey</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Caption">
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Toolbar" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.GreenHouse.Nav" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+</resources>

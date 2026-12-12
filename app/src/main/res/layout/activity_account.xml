@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.account.AccountActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:title="@string/settings" />
+
+
+    <!-- The progress bar overlays the top edge, so it doesn't push the cards down. -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:id="@+id/form"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    style="@style/Widget.GreenHouse.Panel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="0dp"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+                    <TextView
+                        android:textAppearance="@style/TextAppearance.GreenHouse.Meta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="20dp"
+                        android:paddingTop="8dp"
+                        android:text="@string/signed_in_as" />
+
+                    <TextView
+                        android:textAppearance="@style/TextAppearance.GreenHouse.Name"
+                        android:id="@+id/email"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="20dp"
+                        android:paddingBottom="8dp"
+                        tools:text="me@example.com" />
+
+                    <View style="@style/Widget.GreenHouse.SettingsDivider" />
+
+
+                    <TextView
+                        style="@style/Widget.GreenHouse.SettingsHeader"
+                        android:text="@string/section_account" />
+
+                    <TextView
+                        android:id="@+id/row_edit_profile"
+                        style="@style/Widget.GreenHouse.SettingsRow"
+                        android:text="@string/edit_profile"
+                        app:drawableStartCompat="@drawable/ic_edit" />
+
+                    <TextView
+                        android:id="@+id/row_change_password"
+                        style="@style/Widget.GreenHouse.SettingsRow"
+                        android:text="@string/change_password"
+                        app:drawableStartCompat="@drawable/ic_lock" />
+
+                    <TextView
+                        android:id="@+id/row_blocked"
+                        style="@style/Widget.GreenHouse.SettingsRow"
+                        android:text="@string/blocked_users"
+                        app:drawableStartCompat="@drawable/ic_block" />
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/Widget.GreenHouse.Panel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+                    <TextView
+                        style="@style/Widget.GreenHouse.SettingsHeader"
+                        android:text="@string/section_preferences" />
+
+                    <LinearLayout
+                        android:id="@+id/row_theme"
+                        style="@style/Widget.GreenHouse.SettingsValueRow">
+
+                        <TextView
+                            style="@style/Widget.GreenHouse.SettingsRow"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:duplicateParentState="true"
+                            android:paddingStart="20dp"
+                            android:paddingEnd="8dp"
+                            android:text="@string/appearance"
+                            app:drawableStartCompat="@drawable/ic_dark_mode" />
+
+                        <TextView
+                            android:id="@+id/theme_value"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.GreenHouse.Meta"
+                            tools:text="System default" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/row_notifications"
+                        style="@style/Widget.GreenHouse.SettingsValueRow">
+
+                        <TextView
+                            style="@style/Widget.GreenHouse.SettingsRow"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:background="@null"
+                            android:duplicateParentState="true"
+                            android:paddingStart="20dp"
+                            android:paddingEnd="8dp"
+                            android:text="@string/notifications"
+                            app:drawableStartCompat="@drawable/ic_notifications" />
+
+                        <TextView
+                            android:id="@+id/notifications_value"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/TextAppearance.GreenHouse.Meta"
+                            tools:text="On" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/Widget.GreenHouse.Panel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+                    <TextView
+                        style="@style/Widget.GreenHouse.SettingsHeader"
+                        android:text="@string/section_about" />
+
+                    <TextView
+                        android:id="@+id/row_about"
+                        style="@style/Widget.GreenHouse.SettingsRow"
+                        android:text="@string/about_app"
+                        app:drawableStartCompat="@drawable/ic_info" />
+
+                    <TextView
+                        android:id="@+id/row_privacy"
+                        style="@style/Widget.GreenHouse.SettingsRow"
+                        android:text="@string/privacy_policy"
+                        app:drawableStartCompat="@drawable/ic_description" />
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/Widget.GreenHouse.Panel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="vertical"
+                    android:paddingVertical="8dp">
+                    <TextView
+                        android:id="@+id/row_sign_out"
+                        style="@style/Widget.GreenHouse.SettingsRow"
+                        android:text="@string/logout"
+                        app:drawableStartCompat="@drawable/ic_logout" />
+
+                    <TextView
+                        android:id="@+id/row_delete"
+                        style="@style/Widget.GreenHouse.SettingsRow"
+                        android:text="@string/delete_account"
+                        app:drawableStartCompat="@drawable/ic_delete"
+                        android:textColor="@color/danger"
+                        app:drawableTint="@color/danger" />
+
+                    <TextView
+                        android:textAppearance="@style/TextAppearance.GreenHouse.Meta"
+                        android:id="@+id/version"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="12dp"
+                        tools:text="GreenHouse 2.0" />
+        
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <ProgressBar
+            android:id="@+id/progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:indeterminate="true"
+            android:indeterminateTint="@color/colorPrimaryDark"
+            android:visibility="invisible" />
+
+    </FrameLayout>
+</LinearLayout>

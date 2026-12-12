@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Secondary button: soft green fill with green text. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/ripple_dark">
+    <item>
+        <shape>
+            <solid android:color="@color/tonal_fill" />
+            <corners android:radius="@dimen/corner_small" />
+        </shape>
+    </item>
+</ripple>

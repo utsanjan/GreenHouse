@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default avatar: the original charcoal-and-white colours, redrawn as a modern head-and-shoulders mark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <group>
+        <clip-path android:pathData="M60,0a60,60 0,1 1,0 120a60,60 0,1 1,0 -120z" />
+        <path android:pathData="M0,0h120v120h-120z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="0"
+                    android:startY="0"
+                    android:endX="120"
+                    android:endY="120"
+                    android:startColor="#2E3335"
+                    android:endColor="#1E2223" />
+            </aapt:attr>
+        </path>
+        <!-- head -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M60,26a20,20 0,1 1,0 40a20,20 0,1 1,0 -40z" />
+        <!-- shoulders -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M20,124L20,108C20,88.5 37.5,76 60,76C82.5,76 100,88.5 100,108L100,124Z" />
+    </group>
+</vector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- Profile opens from the header and new posts from the + button, so they aren't repeated here. -->
+    <group
+        android:id="@+id/nav_group_main"
+        android:checkableBehavior="single">
+        <item android:id="@+id/nav_home" android:icon="@drawable/nav_home" android:title="@string/home" />
+        <item android:id="@+id/nav_peoples" android:icon="@drawable/nav_find_people" android:title="@string/find_friends" />
+        <item android:id="@+id/nav_friends" android:icon="@drawable/nav_friends" android:title="@string/friends"
+            app:actionLayout="@layout/nav_counter" />
+        <item android:id="@+id/nav_messages" android:icon="@drawable/nav_messages" android:title="@string/messages"
+            app:actionLayout="@layout/nav_counter" />
+    </group>
+    <group android:id="@+id/nav_group_app">
+        <item android:id="@+id/nav_settings" android:icon="@drawable/nav_settings" android:title="@string/settings" />
+        <item android:id="@+id/nav_about" android:icon="@drawable/nav_about" android:title="@string/about" />
+    </group>
+</menu>

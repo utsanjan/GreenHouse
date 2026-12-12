@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Original GreenHouse palette -->
+    <color name="colorPrimary">#5CEAAF</color>
+    <color name="colorPrimaryDark">#00E186</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="mainBackground">#D7D7D7</color>
+    <color name="text_dark">#1F2421</color>
+    <color name="text_grey">#6B716E</color>
+    <color name="like_red">#D75A4A</color>
+    <color name="bubble_out">#C8F7E2</color>
+
+    <color name="ic_launcher_background">#00D697</color>
+    <!-- Subtle gradient laid over every surface that used to be flat green. -->
+    <color name="green_grad_start">#00E186</color>
+    <color name="green_grad_end">#00C9A0</color>
+    <color name="mint_start">#00E186</color>
+    <color name="input_fill">#E6E9E8</color>
+    <color name="input_fill_focused">#FFFFFF</color>
+    <color name="row_fill">#FFFFFF</color>
+    <color name="glass_edge">#CCFFFFFF</color>
+    <color name="tonal_fill">#2400E186</color>
+    <color name="tonal_text">#007A50</color>
+    <color name="danger">#C62828</color>
+    <color name="skeleton">#E4E7E6</color>
+    <color name="nav_text">#202124</color>
+    <color name="nav_selected_fill">#2200E186</color>
+    <color name="ripple_light">#40FFFFFF</color>
+    <color name="ripple_dark">#1F000000</color>
+
+    <!-- Surfaces with a dark-mode twin in values-night/colors.xml. -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_clear">#00FFFFFF</color>
+    <color name="panel_fill">#A6FFFFFF</color>
+    <color name="bubble_in">#FFFFFF</color>
+    <color name="divider">#14000000</color>
+    <color name="sheet_handle">#33000000</color>
+    <color name="day_chip">#CCFFFFFF</color>
+    <color name="nav_icon">#5F6368</color>
+    <color name="dot_off">#33000000</color>
+    <color name="screen_scrim">#00000000</color>
+    <color name="header_action">#B3FFFFFF</color>
+    <color name="link_text">#464C49</color>
+    <!-- Avatar shadow tint (Android 9+), kept faint. -->
+    <color name="avatar_shadow">#59000000</color>
+    <!-- #hashtags and @mentions in posts and comments. -->
+    <color name="tag_link">#00875A</color>
+</resources>

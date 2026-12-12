@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="8dp"
+    app:cardBackgroundColor="@color/row_fill"
+    app:cardCornerRadius="@dimen/corner_large"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="4dp">
+
+        <LinearLayout
+            android:id="@+id/author_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingVertical="4dp"
+            android:layout_marginEnd="-12dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/avatar"
+                style="@style/Widget.GreenHouse.Avatar"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:src="@drawable/profile" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Name"
+                    android:id="@+id/name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    tools:text="Utsanjan Maity" />
+
+                <TextView
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Meta"
+                    android:id="@+id/meta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    tools:text="16 Mar 2024, 09:27" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btn_more"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/ripple_rounded"
+                android:contentDescription="@string/more_options"
+                android:src="@drawable/ic_more_vert"
+                app:tint="@color/text_grey" />
+        </LinearLayout>
+
+        <TextView
+            android:textAppearance="@style/TextAppearance.GreenHouse.Body"
+            android:id="@+id/description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Good old days"
+            android:layout_marginTop="8dp" />
+
+        <!-- Shown in the feed when the caption is cut short: Read more expands it in place, Read less folds it back. -->
+        <TextView
+            android:id="@+id/read_more"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="32dp"
+            android:gravity="center_vertical"
+            android:text="@string/read_more"
+            android:textAppearance="@style/TextAppearance.GreenHouse.Label"
+            android:textColor="@color/link_text"
+            android:visibility="gone" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/image_frame"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/images"
+                android:layout_width="0dp"
+                android:layout_height="250dp"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.blog01.greenhouse.ui.common.DotsIndicator
+                android:id="@+id/image_dots"
+                android:layout_width="wrap_content"
+                android:layout_height="6dp"
+                android:layout_marginTop="10dp"
+                android:importantForAccessibility="no"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/images" />
+
+            <ImageView
+                android:id="@+id/heart"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:alpha="0"
+                android:importantForAccessibility="no"
+                android:src="@drawable/like"
+                app:layout_constraintBottom_toBottomOf="@id/images"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/images" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Icons keep 48dp touch targets; the counts tuck in by -9dp so they sit ~6dp from the glyph. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:layout_marginStart="-12dp">
+
+            <ImageButton
+                android:id="@+id/btn_like"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/ripple_rounded"
+                android:contentDescription="@string/like"
+                android:src="@drawable/dislike" />
+
+            <TextView
+                android:textAppearance="@style/TextAppearance.GreenHouse.Label"
+                android:id="@+id/like_count"
+                android:layout_width="wrap_content"
+                android:layout_marginStart="-9dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="4dp"
+                tools:text="2 Likes" />
+
+            <ImageButton
+                android:id="@+id/btn_comment"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="4dp"
+                android:background="@drawable/ripple_rounded"
+                android:contentDescription="@string/comment"
+                android:src="@drawable/comment" />
+
+            <TextView
+                android:textAppearance="@style/TextAppearance.GreenHouse.Label"
+                android:id="@+id/comment_count"
+                android:layout_width="wrap_content"
+                android:layout_marginStart="-9dp"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="4dp"
+                tools:text="1 Comment" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

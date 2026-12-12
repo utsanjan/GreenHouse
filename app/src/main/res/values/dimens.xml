@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Corner scale: rounded squares and rectangles everywhere, no pills or circles on controls. -->
+    <!--
+        Spacing: 16dp between the top bar or screen edge and the first card, 16dp between
+        cards, 8dp between rows in compact lists. Lists get these from their own padding plus
+        half-gaps on each item (e.g. 8dp padding + 8dp item margin).
+    -->
+    <dimen name="corner_small">14dp</dimen>   <!-- buttons, inputs, icon buttons -->
+    <dimen name="corner_medium">16dp</dimen>  <!-- rows, bubbles, photos, FAB -->
+    <dimen name="corner_large">20dp</dimen>   <!-- cards, panels, dialogs -->
+</resources>

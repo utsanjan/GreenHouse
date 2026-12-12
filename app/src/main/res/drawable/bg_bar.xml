@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Toolbar, status-bar strip and tabs. Horizontal, so stacked bars line up seamlessly. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="0"
+        android:startColor="@color/green_grad_start"
+        android:endColor="@color/green_grad_end" />
+</shape>

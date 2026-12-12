@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Cropped profile pictures waiting to be uploaded. -->
+    <cache-path name="crops" path="crops/" />
+    <!-- A photo being shared from the photo viewer. -->
+    <cache-path name="shared" path="shared/" />
+</paths>

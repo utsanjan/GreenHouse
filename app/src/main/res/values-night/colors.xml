@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark mode: the same greens, with deep green-grey surfaces in place of white. -->
+<resources>
+    <color name="mainBackground">#2A3230</color>
+    <color name="text_dark">#E6EBE9</color>
+    <color name="text_grey">#9DA6A2</color>
+    <color name="bubble_out">#1D4A39</color>
+    <color name="input_fill">#2A3230</color>
+    <color name="input_fill_focused">#333C39</color>
+    <color name="row_fill">#1C2220</color>
+    <color name="glass_edge">#26FFFFFF</color>
+    <color name="tonal_fill">#3300E186</color>
+    <color name="tonal_text">#5CEAAF</color>
+    <color name="danger">#F07070</color>
+    <color name="skeleton">#2A3230</color>
+    <color name="nav_text">#E6EBE9</color>
+    <color name="nav_selected_fill">#3300E186</color>
+    <color name="ripple_dark">#24FFFFFF</color>
+
+    <color name="surface">#1C2220</color>
+    <color name="surface_clear">#001C2220</color>
+    <color name="panel_fill">#B3141917</color>
+    <color name="bubble_in">#262D2B</color>
+    <color name="divider">#1FFFFFFF</color>
+    <color name="sheet_handle">#4DFFFFFF</color>
+    <color name="day_chip">#CC1C2220</color>
+    <color name="nav_icon">#A9B1AE</color>
+    <color name="dot_off">#40FFFFFF</color>
+    <!-- Dims the leaf photo so content stays readable. -->
+    <color name="link_text">#C3CBC7</color>
+    <color name="header_action">#2600E186</color>
+    <color name="screen_scrim">#C70C100F</color>
+    <color name="tag_link">#3DDC97</color>
+</resources>

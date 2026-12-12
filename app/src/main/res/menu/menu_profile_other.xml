@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_unfriend"
+        android:title="@string/unfriend"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_block"
+        android:title="@string/block_user"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_unblock"
+        android:title="@string/unblock_user"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_report"
+        android:title="@string/report_user"
+        app:showAsAction="never" />
+</menu>

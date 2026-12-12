@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.profile.EditProfileActivity">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <ScrollView
+        android:id="@+id/form"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="16dp">
+
+            <LinearLayout
+                android:id="@+id/panel"
+                style="@style/Widget.GreenHouse.Panel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="20dp"
+                android:paddingTop="24dp"
+                android:paddingBottom="24dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/avatar"
+                    style="@style/Widget.GreenHouse.Avatar"
+                    android:layout_width="144dp"
+                    android:layout_height="144dp"
+                    android:layout_gravity="center_horizontal"
+                    android:contentDescription="@string/change_photo"
+                    android:importantForAccessibility="yes"
+                    android:src="@drawable/profile" />
+
+                <TextView
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Meta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:text="@string/tap_to_change_photo" />
+
+                <TextView
+
+                    android:id="@+id/label_status"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="16dp"
+
+                    android:paddingHorizontal="4dp"
+
+
+                    android:text="@string/label_status"
+
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Meta" />
+
+
+                <EditText
+                    android:id="@+id/et_status"
+                    style="@style/Widget.GreenHouse.Input"
+                    android:layout_marginTop="4dp"
+                    android:hint="@string/profile_status"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:maxLength="150" />
+
+                <TextView
+
+                    android:id="@+id/label_username"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="16dp"
+
+                    android:paddingHorizontal="4dp"
+
+
+                    android:text="@string/label_username"
+
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Meta" />
+
+
+                <EditText
+                    android:id="@+id/et_username"
+                    style="@style/Widget.GreenHouse.Input"
+                    android:layout_marginTop="4dp"
+                    android:hint="@string/username_hint"
+                    android:importantForAutofill="no"
+                    android:inputType="textNoSuggestions|textVisiblePassword"
+                    android:maxLength="20" />
+
+                <TextView
+
+                    android:id="@+id/label_fullname"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="16dp"
+
+                    android:paddingHorizontal="4dp"
+
+
+                    android:text="@string/full_name"
+
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Meta" />
+
+
+                <EditText
+                    android:id="@+id/et_fullname"
+                    style="@style/Widget.GreenHouse.Input"
+                    android:layout_marginTop="4dp"
+                    android:hint="@string/full_name"
+                    android:importantForAutofill="no"
+                    android:inputType="textPersonName|textCapWords"
+                    android:maxLength="50" />
+
+                <LinearLayout
+                    android:id="@+id/section_private"
+                    tools:ignore="UseCompoundDrawables"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="4dp">
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_lock"
+                        app:tint="@color/text_grey" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:text="@string/private_details_note"
+                        android:textAppearance="@style/TextAppearance.GreenHouse.Meta" />
+                </LinearLayout>
+
+                <TextView
+
+                    android:id="@+id/label_country"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="12dp"
+
+                    android:paddingHorizontal="4dp"
+
+
+                    android:text="@string/country"
+
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Meta" />
+
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/et_country"
+                    style="@style/Widget.GreenHouse.Input"
+                    android:layout_marginTop="4dp"
+                    android:completionThreshold="1"
+                    android:drawablePadding="8dp"
+                    android:dropDownVerticalOffset="4dp"
+                    android:popupBackground="@drawable/bg_menu"
+                    android:hint="@string/country_hint"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textCapWords|textNoSuggestions"
+                    android:maxLines="1"
+                    app:drawableEndCompat="@drawable/ic_expand_more"
+                    app:drawableTint="@color/text_grey" />
+
+                <TextView
+
+                    android:id="@+id/label_dob"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="16dp"
+
+                    android:paddingHorizontal="4dp"
+
+
+                    android:text="@string/date_of_birth"
+
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Meta" />
+
+
+                <EditText
+                    android:id="@+id/et_dob"
+                    style="@style/Widget.GreenHouse.Input"
+                    android:layout_marginTop="4dp"
+                    android:hint="@string/dob_hint"
+                    android:importantForAutofill="no"
+                    android:inputType="none"
+                    android:cursorVisible="false"
+                    android:drawablePadding="8dp"
+                    android:focusable="false"
+                    app:drawableEndCompat="@drawable/ic_calendar"
+                    app:drawableTint="@color/text_grey" />
+
+                <TextView
+
+                    android:id="@+id/label_gender"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="16dp"
+
+                    android:paddingHorizontal="4dp"
+
+
+                    android:text="@string/gender"
+
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Meta" />
+
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/et_gender"
+                    style="@style/Widget.GreenHouse.Input"
+                    android:layout_marginTop="4dp"
+                    android:hint="@string/choose_hint"
+                    android:importantForAutofill="no"
+                    android:inputType="none"
+                    android:cursorVisible="false"
+                    android:focusable="false"
+                    android:drawablePadding="8dp"
+                    android:dropDownVerticalOffset="4dp"
+                    android:popupBackground="@drawable/bg_menu"
+                    app:drawableEndCompat="@drawable/ic_expand_more"
+                    app:drawableTint="@color/text_grey" />
+
+                <TextView
+
+                    android:id="@+id/label_relationship"
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="16dp"
+
+                    android:paddingHorizontal="4dp"
+
+
+                    android:text="@string/relationship_status"
+
+                    android:textAppearance="@style/TextAppearance.GreenHouse.Meta" />
+
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/et_relationship"
+                    style="@style/Widget.GreenHouse.Input"
+                    android:layout_marginTop="4dp"
+                    android:hint="@string/choose_hint"
+                    android:importantForAutofill="no"
+                    android:inputType="none"
+                    android:cursorVisible="false"
+                    android:focusable="false"
+                    android:drawablePadding="8dp"
+                    android:dropDownVerticalOffset="4dp"
+                    android:popupBackground="@drawable/bg_menu"
+                    app:drawableEndCompat="@drawable/ic_expand_more"
+                    app:drawableTint="@color/text_grey" />
+            </LinearLayout>
+
+            <ProgressBar
+                android:id="@+id/progress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:indeterminate="true"
+                android:indeterminateTint="@color/colorPrimaryDark"
+                android:visibility="invisible" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_save"
+                style="@style/Widget.GreenHouse.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:minWidth="200dp"
+                android:text="@string/save" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

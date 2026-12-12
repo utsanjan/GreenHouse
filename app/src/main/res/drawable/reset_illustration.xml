@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reset-password illustration: the original GIF's sparkles, circle and check, redrawn as a sharp vector in
+     the brand greens. Sparkles pop, the circle grows, the check draws itself, then it all shrinks away.
+     ResetPasswordActivity replays it in a loop, like the GIF did. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="120dp"
+            android:height="120dp"
+            android:viewportWidth="120"
+            android:viewportHeight="120">
+            <group android:name="all" android:pivotX="60" android:pivotY="60">
+                <group android:name="circle" android:pivotX="60" android:pivotY="60" android:scaleX="0" android:scaleY="0">
+                    <path android:pathData="M60,26a34,34 0,1 1,0 68a34,34 0,1 1,0 -68z">
+                        <aapt:attr name="android:fillColor">
+                            <gradient android:type="linear" android:startX="26" android:startY="26"
+                                android:endX="94" android:endY="94"
+                                android:startColor="#3300E186" android:endColor="#3300C9A0" />
+                        </aapt:attr>
+                    </path>
+                </group>
+                <path
+                    android:name="check"
+                    android:pathData="M45,61L55,71L76,50"
+                    android:strokeWidth="7"
+                    android:strokeLineCap="round"
+                    android:strokeLineJoin="round"
+                    android:trimPathEnd="0">
+                    <aapt:attr name="android:strokeColor">
+                        <gradient android:type="linear" android:startX="45" android:startY="71"
+                            android:endX="76" android:endY="50"
+                            android:startColor="#00E186" android:endColor="#00C9A0" />
+                    </aapt:attr>
+                </path>
+            </group>
+            <group android:name="s1" android:translateX="24" android:translateY="30" android:scaleX="0" android:scaleY="0">
+                <path android:name="s1_p" android:pathData="M0,-3.5L0,-8M0,3.5L0,8M3.03,-1.75L6.93,-4M-3.03,-1.75L-6.93,-4M-3.03,1.75L-6.93,4M3.03,1.75L6.93,4" android:strokeColor="#00C9A0"
+                    android:strokeWidth="2.2" android:strokeLineCap="round" />
+            </group>
+            <group android:name="s2" android:translateX="97" android:translateY="34" android:scaleX="0" android:scaleY="0">
+                <path android:name="s2_p" android:pathData="M0,-3.5L0,-8M0,3.5L0,8M3.03,-1.75L6.93,-4M-3.03,-1.75L-6.93,-4M-3.03,1.75L-6.93,4M3.03,1.75L6.93,4" android:strokeColor="#00C9A0"
+                    android:strokeWidth="2.2" android:strokeLineCap="round" />
+            </group>
+            <group android:name="s3" android:translateX="90" android:translateY="94" android:scaleX="0" android:scaleY="0">
+                <path android:name="s3_p" android:pathData="M0,-3.5L0,-8M0,3.5L0,8M3.03,-1.75L6.93,-4M-3.03,-1.75L-6.93,-4M-3.03,1.75L-6.93,4M3.03,1.75L6.93,4" android:strokeColor="#00C9A0"
+                    android:strokeWidth="2.2" android:strokeLineCap="round" />
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="all">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="scaleX" android:startOffset="0" android:duration="0"
+                    android:valueFrom="1" android:valueTo="1" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="0" android:duration="0"
+                    android:valueFrom="1" android:valueTo="1" />
+                <objectAnimator android:propertyName="scaleX" android:startOffset="1800" android:duration="250"
+                    android:valueFrom="1" android:valueTo="0" android:interpolator="@android:interpolator/fast_out_linear_in" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="1800" android:duration="250"
+                    android:valueFrom="1" android:valueTo="0" android:interpolator="@android:interpolator/fast_out_linear_in" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="circle">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="scaleX" android:startOffset="0" android:duration="0"
+                    android:valueFrom="0" android:valueTo="0" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="0" android:duration="0"
+                    android:valueFrom="0" android:valueTo="0" />
+                <objectAnimator android:propertyName="scaleX" android:startOffset="200" android:duration="450"
+                    android:valueFrom="0" android:valueTo="1" android:interpolator="@android:anim/overshoot_interpolator" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="200" android:duration="450"
+                    android:valueFrom="0" android:valueTo="1" android:interpolator="@android:anim/overshoot_interpolator" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="check">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="trimPathEnd" android:startOffset="0" android:duration="0"
+                    android:valueFrom="0" android:valueTo="0" />
+                <objectAnimator android:propertyName="trimPathEnd" android:startOffset="550" android:duration="420"
+                    android:valueFrom="0" android:valueTo="1" android:interpolator="@android:interpolator/fast_out_slow_in" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="s1">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="scaleX" android:startOffset="0" android:duration="0"
+                    android:valueFrom="0" android:valueTo="0" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="0" android:duration="0"
+                    android:valueFrom="0" android:valueTo="0" />
+                <objectAnimator android:propertyName="scaleX" android:startOffset="0" android:duration="380"
+                    android:valueFrom="0" android:valueTo="1.0" android:interpolator="@android:anim/overshoot_interpolator" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="0" android:duration="380"
+                    android:valueFrom="0" android:valueTo="1.0" android:interpolator="@android:anim/overshoot_interpolator" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="s1_p">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="strokeAlpha" android:startOffset="0" android:duration="0"
+                    android:valueFrom="1" android:valueTo="1" />
+                <objectAnimator android:propertyName="strokeAlpha" android:startOffset="1000" android:duration="350"
+                    android:valueFrom="1" android:valueTo="0" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="s2">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="scaleX" android:startOffset="0" android:duration="0"
+                    android:valueFrom="0" android:valueTo="0" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="0" android:duration="0"
+                    android:valueFrom="0" android:valueTo="0" />
+                <objectAnimator android:propertyName="scaleX" android:startOffset="120" android:duration="380"
+                    android:valueFrom="0" android:valueTo="0.7" android:interpolator="@android:anim/overshoot_interpolator" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="120" android:duration="380"
+                    android:valueFrom="0" android:valueTo="0.7" android:interpolator="@android:anim/overshoot_interpolator" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="s2_p">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="strokeAlpha" android:startOffset="0" android:duration="0"
+                    android:valueFrom="1" android:valueTo="1" />
+                <objectAnimator android:propertyName="strokeAlpha" android:startOffset="1120" android:duration="350"
+                    android:valueFrom="1" android:valueTo="0" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="s3">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="scaleX" android:startOffset="0" android:duration="0"
+                    android:valueFrom="0" android:valueTo="0" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="0" android:duration="0"
+                    android:valueFrom="0" android:valueTo="0" />
+                <objectAnimator android:propertyName="scaleX" android:startOffset="240" android:duration="380"
+                    android:valueFrom="0" android:valueTo="0.9" android:interpolator="@android:anim/overshoot_interpolator" />
+                <objectAnimator android:propertyName="scaleY" android:startOffset="240" android:duration="380"
+                    android:valueFrom="0" android:valueTo="0.9" android:interpolator="@android:anim/overshoot_interpolator" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="s3_p">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator android:propertyName="strokeAlpha" android:startOffset="0" android:duration="0"
+                    android:valueFrom="1" android:valueTo="1" />
+                <objectAnimator android:propertyName="strokeAlpha" android:startOffset="1240" android:duration="350"
+                    android:valueFrom="1" android:valueTo="0" />
+            </set>
+        </aapt:attr>
+    </target>
+</animated-vector>

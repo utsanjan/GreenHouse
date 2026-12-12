@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 9+ can tint shadows: keep the avatar's shadow faint so it reads as a soft lift. -->
+    <style name="Widget.GreenHouse.Avatar" parent="Base.Widget.GreenHouse.Avatar">
+        <item name="android:outlineSpotShadowColor">@color/avatar_shadow</item>
+        <item name="android:outlineAmbientShadowColor">@color/avatar_shadow</item>
+    </style>
+</resources>

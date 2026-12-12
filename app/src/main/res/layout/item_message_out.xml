@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="end"
+    android:orientation="vertical"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="2dp">
+
+    <TextView
+        android:id="@+id/day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_day"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="3dp"
+        android:textAppearance="@style/TextAppearance.GreenHouse.Meta"
+        android:visibility="gone"
+        tools:text="Today"
+        tools:visibility="visible" />
+
+    <TextView
+        android:textAppearance="@style/TextAppearance.GreenHouse.Body"
+        android:id="@+id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="56dp"
+        android:layout_marginEnd="0dp"
+        android:autoLink="web"
+        android:background="@drawable/bubble_out"
+        android:elevation="1dp"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="10dp"
+        android:textIsSelectable="true"
+        tools:text="Hey! How are you?" />
+
+    <!-- Photo message: a rounded picture instead of a text bubble. -->
+    <ImageView
+        android:id="@+id/photo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="56dp"
+        android:layout_marginEnd="0dp"
+        android:adjustViewBounds="true"
+        android:background="@drawable/bg_skeleton"
+        android:contentDescription="@string/photo"
+        android:maxWidth="240dp"
+        android:maxHeight="320dp"
+        android:minWidth="120dp"
+        android:minHeight="120dp"
+        android:scaleType="fitCenter"
+        android:visibility="gone" />
+
+    <TextView
+        android:textAppearance="@style/TextAppearance.GreenHouse.Caption"
+        android:id="@+id/time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="4dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/bg_pill"
+        android:paddingHorizontal="6dp"
+        android:textColor="@android:color/white"
+        android:visibility="gone"
+        tools:text="09:27"
+        tools:visibility="visible" />
+</LinearLayout>
