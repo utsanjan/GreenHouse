@@ -4,17 +4,14 @@
 
 # GreenHouse
 
-**A social app for sharing everyday moments with friends.**<br>
-Post photos, follow conversations and chat, all in a calm, green space.
-
 [![CI](https://github.com/utsanjan/GreenHouse/actions/workflows/ci.yml/badge.svg)](https://github.com/utsanjan/GreenHouse/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/github/license/utsanjan/GreenHouse?color=00C9A0)](LICENSE)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-00E186?logo=android&logoColor=white)
 ![Java 17](https://img.shields.io/badge/Java-17-00C9A0?logo=openjdk&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Backend-Firebase-00E186?logo=firebase&logoColor=white)
 
-[Features](#features) · [Screenshots](#screenshots) · [Getting started](#getting-started) · [Backend](#backend) · [Contributing](#contributing)
-
+**A social app for sharing everyday moments with friends.**<br>
+Post photos, follow conversations, and chat, all in a calm, green space.
 </div>
 
 ---
@@ -136,18 +133,7 @@ GitHub Actions runs both on every push to `master` and on every pull request.
 
 ## Contributing
 
-Bug reports and ideas are welcome. Please [open an issue](https://github.com/utsanjan/GreenHouse/issues) describing what happened and how to reproduce it. Pull requests should pass the unit tests, lint and backend tests above.
-
-## Support
-
-If you find GreenHouse useful, you can support its development:
-
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/utsanjan)
-[![Discord](https://dcbadge.limes.pink/api/server/uavTPkr?style=flat)](https://discord.gg/bvzTHWnD3n)
-
-## License
-
-Released under the [MIT License](LICENSE). See [docs/privacy-policy.md](docs/privacy-policy.md) for how the app handles user data.
+Bug reports and ideas are welcome. Please [open an issue](https://github.com/utsanjan/GreenHouse/issues) describing what happened and how to reproduce it. Pull requests should pass the unit tests, lint, and backend tests above.
 
 ## Contact
 
@@ -155,4 +141,4 @@ Built by **Utsanjan Maity**, with contributions from [Saptarshi Samanta](https:/
 
 - Email: [utsanjan@dynasage.com](mailto:utsanjan@dynasage.com)
 - Instagram: [@utsanjan](https://www.instagram.com/utsanjan/)
-- YouTube: [DopeSatan](https://www.youtube.com/DopeSatan)
+- YouTube: [DynaSage](https://www.youtube.com/DopeSatan)
