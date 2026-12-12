@@ -1,0 +1,16 @@
+{
+  "name": "greenhouse-functions",
+  "private": true,
+  "description": "Sends GreenHouse push notifications for new messages and in-app notifications.",
+  "main": "index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "deploy": "firebase deploy --only functions"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.6.0",
+    "firebase-functions": "^7.4.0"
+  }
+}

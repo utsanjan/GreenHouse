@@ -1,0 +1,12 @@
+{
+  "name": "greenhouse-firebase-tests",
+  "private": true,
+  "description": "Tests for database.rules.json and functions/. Run from the repo root: firebase emulators:exec --only database --project demo-greenhouse \"npm --prefix firebase-tests test\"",
+  "scripts": {
+    "test": "node rules.test.mjs && FIREBASE_DATABASE_EMULATOR_HOST=127.0.0.1:9123 node functions.test.js && FIREBASE_DATABASE_EMULATOR_HOST=127.0.0.1:9123 node backfill.test.js"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.0",
+    "firebase": "^12.0.0"
+  }
+}

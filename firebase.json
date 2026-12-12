@@ -1,0 +1,14 @@
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "functions": {
+    "source": "functions",
+    "runtime": "nodejs22",
+    "ignore": ["node_modules", ".env.example", "backfill.js"]
+  },
+  "emulators": {
+    "database": { "port": 9123 },
+    "ui": { "enabled": false }
+  }
+}
