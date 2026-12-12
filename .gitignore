@@ -1,14 +1,26 @@
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/navEditor.xml
-/.idea/workspace.xml
-/.idea/assetWizardSettings.xml
+.gradle/
+.kotlin/
+build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
 .DS_Store
-/build
 /captures
 .externalNativeBuild
 .cxx
+
+# Android Studio: keep shared code style and VCS mapping, ignore the rest
+/.idea/*
+!/.idea/codeStyles/
+!/.idea/vcs.xml
+
+# Firebase
+node_modules/
+functions/.env
+.firebase/
+firebase-debug.log
+database-debug.log
+# Firebase app config (project keys): keep it out of the public repo.
+app/google-services.json
