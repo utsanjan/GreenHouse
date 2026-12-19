@@ -4,7 +4,8 @@
 
 # GreenHouse
 
-[![License: MIT](https://img.shields.io/github/license/utsanjan/GreenHouse?color=00C9A0)](LICENSE)
+[![CI](https://github.com/utsanjan/GreenHouse/actions/workflows/ci.yml/badge.svg)](https://github.com/utsanjan/GreenHouse/actions/workflows/ci.yml)
+[![License: MPL 2.0](https://img.shields.io/badge/License-MPL%202.0-00C9A0)](LICENSE)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-00E186?logo=android&logoColor=white)
 
 **A social app for sharing everyday moments with friends.**<br>
