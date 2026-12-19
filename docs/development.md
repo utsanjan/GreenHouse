@@ -1,8 +1,6 @@
 # Developer guide
 
-How GreenHouse is built, and how to run it from source. For what the app does, see the [README](../README.md).
-
-[![CI](https://github.com/utsanjan/GreenHouse/actions/workflows/ci.yml/badge.svg)](https://github.com/utsanjan/GreenHouse/actions/workflows/ci.yml)
+How GreenHouse is built and how to run it from source. For what the app does, see the [README](../README.md).
 
 ## Tech stack
 
@@ -53,7 +51,7 @@ Everything outside the app lives in this repository too:
 | --- | --- |
 | `database.rules.json` | Security rules that check who can read and write each part of the database, and validate every write |
 | `functions/` | Cloud Functions that send push notifications, plus a script to upgrade existing data |
-| `firebase-tests/` | Emulator tests for the rules, the functions and the upgrade script |
+| `firebase-tests/` | Emulator tests for the rules, the functions, and the upgrade script |
 
 See **[firebase-setup.md](firebase-setup.md)** for deploying the rules and functions and for limiting uploads.
 
@@ -81,4 +79,4 @@ GitHub Actions runs both on every push to `master` and on every pull request.
 
 ## Contributing
 
-Pull requests should pass the unit tests, lint and backend tests above. For larger changes, please [open an issue](https://github.com/utsanjan/GreenHouse/issues) first to talk it through.
+Pull requests should pass the unit tests, lint, and backend tests above. For larger changes, please [open an issue](https://github.com/utsanjan/GreenHouse/issues) first to talk it through.
