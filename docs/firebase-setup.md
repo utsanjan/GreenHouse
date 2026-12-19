@@ -6,7 +6,7 @@ Steps for the parts of GreenHouse that live outside the app: database rules, pus
 
 `database.rules.json` controls who can read and write each part of the database. It also checks the shape and size of everything written: post length, at most 4 images, server timestamps, valid usernames and so on.
 
-Test before deploying (needs Java 11+ and the Firebase CLI):
+Test before deploying (needs the Firebase CLI; version 16 and newer need Java 25 or newer):
 
 ```sh
 npm --prefix firebase-tests install

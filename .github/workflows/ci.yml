@@ -14,9 +14,9 @@ jobs:
     name: App — unit tests, lint, debug build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 17
@@ -72,20 +72,21 @@ jobs:
     name: Database rules, functions and backfill
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
-      - uses: actions/setup-java@v4
+      # The Firebase CLI's emulators need Java 25 or newer since version 16.
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 25
 
       - name: Install
         run: |
-          npm install -g firebase-tools
+          npm install -g firebase-tools@16
           npm ci --prefix functions || npm install --prefix functions
           npm ci --prefix firebase-tests || npm install --prefix firebase-tests
 
