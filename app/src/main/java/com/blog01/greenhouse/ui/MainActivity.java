@@ -167,8 +167,9 @@ public class MainActivity extends BaseActivity {
             header.navUsername.setText(handle != null ? "@" + handle : null);
         });
         header.getRoot().setOnClickListener(v -> {
+            // No photo morph here: the drawer slides away at the same time, which would leave
+            // the photo floating on its own. Open it like the other drawer items.
             drawer.closeDrawers();
-            Motion.offerAvatar(header.navProfileImage);
             UserProfileActivity.open(this, me, me);
         });
         b.navLogout.setOnClickListener(v -> {
