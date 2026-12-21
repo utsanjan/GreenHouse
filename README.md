@@ -24,7 +24,7 @@ Post photos, follow conversations, and chat, all in a calm, green space.
   <img src="docs/screenshots/7-home-dark.jpg" width="13%" alt="Home feed in dark mode">
 </p>
 
-## What you can do
+## ✨ What you can do
 
 ### 📸 Share your day
 Post up to four photos with a caption. Add #hashtags so others can find posts on the same topic, and @mention a friend to point them to it. Not ready to post yet? Save it as a draft and finish it later.
@@ -44,24 +44,20 @@ Open any photo full screen and pinch to zoom. Press and hold to save it to your 
 ### 🌙 Make it yours
 Pick a profile picture, write a short bio, and choose light mode, dark mode, or follow your phone's setting.
 
-## Your privacy
+## 🔒 Your privacy
 
-- Your birthday, gender and relationship status are visible to your friends only.
+- Your birthday, gender, and relationship status are visible to your friends only.
 - Block anyone you don't want to hear from, and report posts that break the rules.
-- Delete your account at any time from **Settings**. This removes your profile, posts and friendships.
+- Delete your account at any time from **Settings**. This removes your profile, posts, and friendships.
 - Drafts stay on your phone until you post them.
 
 Read the full [privacy policy](docs/privacy-policy.md).
 
-## Getting the app
+## 📲 Getting the app
 
-GreenHouse runs on phones with **Android 8.0 or newer**. It isn't on the Play Store yet. If you'd like to try it, get in touch using the details below, or build it yourself with the [developer guide](docs/development.md).
+GreenHouse runs on phones with **Android 8.0 or newer**. It isn't on the Play Store yet. If you'd like to try it, get in touch using the details below, or build it yourself with the [developer guide](docs/development.md). Found a bug or have an idea? [Open an issue](https://github.com/utsanjan/GreenHouse/issues) and tell us what happened. Screenshots help a lot.
 
-## Feedback
-
-Found a bug or have an idea? [Open an issue](https://github.com/utsanjan/GreenHouse/issues) and tell us what happened. Screenshots help a lot.
-
-## Contact
+## 📧 Contact
 
 Built by **Utsanjan Maity**, with contributions from [Saptarshi Samanta](https://github.com/saptarshi2000).
 
