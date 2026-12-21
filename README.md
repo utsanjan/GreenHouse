@@ -26,22 +26,22 @@ Post photos, follow conversations, and chat, all in a calm, green space.
 
 ## ✨ What you can do
 
-### 📸 Share your day
+#### 📸 Share your day
 Post up to four photos with a caption. Add #hashtags so others can find posts on the same topic, and @mention a friend to point them to it. Not ready to post yet? Save it as a draft and finish it later.
 
-### 💬 Join the conversation
+#### 💬 Join the conversation
 Double-tap a photo to like it, leave a comment, or reply to someone else's. Long captions stay tidy behind *Read more*, so your feed is easy to scroll.
 
-### 👋 Find your people
+#### 👋 Find your people
 Search for friends by name or username, or browse *People you may know*. Send a friend request, and build your circle from there.
 
-### ✉️ Chat in private
+#### ✉️ Chat in private
 Send messages and photos one-to-one. You'll see when your message is sent and when it's been seen, and you get a notification when someone writes back.
 
-### 🖼️ Enjoy the photos
+#### 🖼️ Enjoy the photos
 Open any photo full screen and pinch to zoom. Press and hold to save it to your gallery or share it with another app.
 
-### 🌙 Make it yours
+#### 🌙 Make it yours
 Pick a profile picture, write a short bio, and choose light mode, dark mode, or follow your phone's setting.
 
 ## 🔒 Your privacy
